@@ -24,7 +24,7 @@ Third-party plugins are not supported by Akai; save your work often. If an earli
 
 ## Desktop version
 
-The same model for Mac (AU, VST3, AAX, standalone) and Windows (VST3, AAX, standalone), free: https://vd-audio-plugins.netlify.app/free-eq.html
+The same model for Mac (AU, VST3, AAX, standalone) and Windows (VST3, AAX, standalone), free: https://vd-audio-plugins.com/free-eq.html
 
 ## About
 
